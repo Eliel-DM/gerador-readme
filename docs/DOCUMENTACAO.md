@@ -23,7 +23,8 @@ Foi criada para o fluxo de estudos em cursos (ex.: Alura): ao final de um curso,
 | 3 | Se existir pasta `desafio/`, lê para linkar no README |
 | 4 | Pergunta ao usuário: nome do curso/plataforma e link do certificado (se não informados) |
 | 5 | Escreve o `README.md` na raiz seguindo o modelo padrão |
-| 6 | Roda `git status` e confirma que **apenas** o `README.md` mudou |
+| 6 | Revisa a ortografia do README (regra 5) — texto corrido em pt-BR, fora do escopo: código, URLs, badges, tags |
+| 7 | Roda `git status` e confirma que **apenas** o `README.md` mudou |
 
 ---
 
@@ -33,6 +34,7 @@ Foi criada para o fluxo de estudos em cursos (ex.: Alura): ao final de um curso,
 - 📖 **Descreve o que existe** — o README reflete o conteúdo real do repositório, sem suposições.
 - 🇧🇷 **Padrão do usuário** — badges, seções com emoji, tabelas e texto em português do Brasil.
 - 🔒 **Nunca se versiona no repo alvo** — antes de agir, garante que `.openclaude/skills/` está no `.gitignore` do repositório (cria o `.gitignore` se não existir). A skill é instalação local e nunca é commitada nem enviada com o repo do usuário.
+- ✍️ **Revisão ortográfica pt-BR** — antes de concluir, valida acentuação, hifenização, concordância, regência e pontuação de todo o texto corrido do README. **Excluídos da revisão**: blocos de código, `inline code`, URLs, comandos, nomes de arquivos/funções, labels/URLs de badges e banners, âncoras, emojis e conteúdo dentro de tags HTML.
 
 ---
 
@@ -94,6 +96,7 @@ Mínimo (a skill pergunta o que faltar):
 - [ ] `git status` mostra apenas `README.md` (e `.gitignore` da regra 4) como alteração
 - [ ] Certificado com link informado (ou marcador `COLOCAR-LINK-DO-CERTIFICADO` + aviso)
 - [ ] Footer declara o modelo de IA exato usado (nome + versão)
+- [ ] Ortografia validada em pt-BR (texto corrido apenas — código, URLs e badges ficam de fora)
 
 ---
 

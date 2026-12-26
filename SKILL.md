@@ -18,6 +18,7 @@ Sua única função: **ler o repositório atual e criar/atualizar um `README.md`
    .openclaude/skills/
    ```
    A pasta da skill é instalação local e **não pode ser commitada nem enviada** junto com o repositório do usuário.
+5. **Valide toda a ortografia do `README.md` final (padrões do pt-BR).** Antes de concluir, revise o texto: acentuação, uso do hífen, maiúsculas/minúsculas, concordância, regência, pontuação e grafia de palavras (ex.: "classe", não "klasse"; "exibindo", não "exibindo-os" indevidamente). **Fora da revisão** — tudo que tem formatação própria ou não é texto corrido: blocos de código, `inline code`, URLs, comandos, nomes de arquivos/funções/variáveis, labels e URLs de badges e banners, âncoras, emojis e qualquer conteúdo dentro de tags HTML (`<details>`, `<summary>`, `<img>` etc.). Revise apenas o que um leitor lê como frase.
 
 ## Fluxo de execução
 
@@ -30,7 +31,8 @@ Sua única função: **ler o repositório atual e criar/atualizar um `README.md`
    - Link do certificado (URL `https://cursos.alura.com.br/certificate/...`)?
    Se o usuário não souber o link, deixe o botão da seção Certificado com o marcador `COLOCAR-LINK-DO-CERTIFICADO` e avise.
 6. Escreva o `README.md` seguindo o modelo abaixo.
-7. Ao final, rode `git status` e confirme que **apenas** o `README.md` (e o `.gitignore`, se criado/atualizado) mudaram.
+7. Revise a ortografia do README conforme a regra 5 — **todo o texto corrido em pt-BR**, ignorando código, URLs, badges e demais elementos com formatação própria.
+8. Ao final, rode `git status` e confirme que **apenas** o `README.md` (e o `.gitignore`, se criado/atualizado) mudaram.
 
 ## Modelo do README
 
@@ -168,3 +170,4 @@ Repositório criado durante o curso **<nome do curso>** da [<plataforma>](<link 
 - [ ] Nenhuma badge com informação vazia/redundante
 - [ ] Nenhum arquivo de código foi criado/alterado (`git status` mostra só o `README.md` + `.gitignore` da regra 4)
 - [ ] Certificado incluído com o link informado pelo usuário, ou marcador `COLOCAR-LINK-DO-CERTIFICADO` com aviso
+- [ ] Ortografia validada (regra 5): todo texto corrido segue o pt-BR — código, URLs, badges e tags ficam de fora da revisão
