@@ -91,6 +91,8 @@ gerador-readme/
 ## Aviso
 
 > ⚠️ Skill de confiança **local** — revise o `SKILL.md` antes de instalar conteúdo de terceiros.
+>
+> 🎨 Modelo visual inspirado no projeto [readme-ai](https://github.com/eli64s/readme-ai) — adaptado para o fluxo de cursos (pt-BR, certificado, desafio).
 
 ---
 

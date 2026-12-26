@@ -8,6 +8,8 @@ Documentação completa da skill `gerador-readme` do [OpenClaude](https://github
 
 A `gerador-readme` tem **uma única função**: ler o repositório atual e criar/atualizar um `README.md` profissional sobre ele.
 
+> 🎨 **Referência de design:** o modelo visual da skill (banner, badges, colapsáveis, alertas) foi inspirado nas convenções do projeto [readme-ai](https://github.com/eli64s/readme-ai), avaliado e adaptado com aprovação do usuário em 2026-12-26.
+
 Foi criada para o fluxo de estudos em cursos (ex.: Alura): ao final de um curso, o repositório de exercícios é documentado sempre no mesmo padrão, incluindo o **link do certificado** do curso concluído.
 
 ---
