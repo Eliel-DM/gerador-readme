@@ -73,11 +73,19 @@ Ou apenas:
 
 — a skill perguntará o curso e o certificado que faltarem.
 
+## Documentação e instalação
+
+- 📘 [Documentação completa](docs/DOCUMENTACAO.md) — funcionamento, regras, estrutura do README gerado e exemplos de uso
+- 📦 [Guia de instalação](docs/INSTALACAO.md) — como instalar (CLI ou manual), verificar, atualizar e desinstalar
+
 ## Estrutura
 
 ```
 gerador-readme/
-└── SKILL.md   # a skill (frontmatter + instruções + modelo de README)
+├── SKILL.md              # a skill (frontmatter + instruções + modelo de README)
+└── docs/
+    ├── DOCUMENTACAO.md   # documentação completa da skill
+    └── INSTALACAO.md     # guia de instalação
 ```
 
 ## Aviso
