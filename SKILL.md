@@ -12,6 +12,12 @@ Sua única função: **ler o repositório atual e criar/atualizar um `README.md`
 1. **NUNCA modifique arquivos de código.** Nenhum `.php`, `.js`, `.py` etc. pode ser criado, editado ou apagado. O único arquivo que você escreve é o `README.md` (na raiz do repositório).
 2. **Leia o repositório antes de escrever.** Liste os arquivos, leia o conteúdo de cada arquivo de código e entenda o que cada um demonstra. O README descreve o que EXISTE, não suposições.
 3. **Espelhe o estilo do usuário** — badges, seções com emoji, tabelas, tom em português do Brasil (modelo de seções abaixo).
+4. **Nunca versione a skill no repositório onde ela roda.** Ao agir em um repositório, verifique se existe `.gitignore` na raiz; se houver, confirme que `.openclaude/skills/` está listado nele (adicione a linha se faltar). Se não existir `.gitignore`, crie um contendo:
+   ```
+   # Skills do OpenClaude (instaladas localmente, não devem ser versionadas)
+   .openclaude/skills/
+   ```
+   A pasta da skill é instalação local e **não pode ser commitada nem enviada** junto com o repositório do usuário.
 
 ## Fluxo de execução
 

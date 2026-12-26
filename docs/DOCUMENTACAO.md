@@ -30,6 +30,7 @@ Foi criada para o fluxo de estudos em cursos (ex.: Alura): ao final de um curso,
 - 🚫 **Nunca modifica arquivos de código** — nenhum `.php`, `.js`, `.py` etc. é criado, editado ou apagado. O único arquivo escrito é o `README.md`.
 - 📖 **Descreve o que existe** — o README reflete o conteúdo real do repositório, sem suposições.
 - 🇧🇷 **Padrão do usuário** — badges, seções com emoji, tabelas e texto em português do Brasil.
+- 🔒 **Nunca se versiona no repo alvo** — antes de agir, garante que `.openclaude/skills/` está no `.gitignore` do repositório (cria o `.gitignore` se não existir). A skill é instalação local e nunca é commitada nem enviada com o repo do usuário.
 
 ---
 
