@@ -36,20 +36,30 @@ Foi criada para o fluxo de estudos em cursos (ex.: Alura): ao final de um curso,
 
 ## Estrutura do README gerado
 
-```
-# <nome-do-repo>
-[badges: linguagem · curso · status]
-> descrição curta do curso/projeto
+Visual aprovado pelo usuário (inspirado em convenções do [readme-ai](https://github.com/eli64s/readme-ai)):
 
-📋 Sobre o projeto        → origem e conteúdo do repo
-⚙️ Requisitos             → versão mínima e como executar
-📁 Estrutura de arquivos  → tabela: arquivo | tópico | descrição
-🔍 Detalhes dos exemplos  → explicação por arquivo (funções, pegadinhas)
-🚀 Execução dos exemplos  → comandos prontos
-🎯 Desafio                → link para desafio/desafio.md (se existir)
-🏆 Certificado            → tabela com curso, plataforma e link do certificado
-> nota de rodapé (README gerado com auxílio de IA)
 ```
+[capsule-render] banner "waving" — gradiente da cor da linguagem, título + descrição
+[badges]         SOMENTE dados reais: curso/plataforma · linguagem+versão · status
+                 · last-commit (dinâmica do GitHub) — estilo flat-square
+[nav]            âncoras clicáveis para as seções geradas
+🎓 Sobre o curso      → origem e conteúdo do repo
+📂 Estrutura          → ASCII tree (├── └──) com descrição em 1 linha por arquivo
+🔍 Detalhes           → um <details> colapsável por arquivo (funções, pegadinhas)
+🚀 Como executar      → clone + comandos, com alerta > [!TIP] sobre dependências
+🎯 Desafio            → link para desafio/DESAFIO.md, com alerta > [!IMPORTANT] (se existir)
+🏆 Certificado        → botão for-the-badge + tabela curso/plataforma
+[capsule-render] footer "waving" espelhado do banner
+> nota de rodapé: modelo de IA exato usado (ex.: GLM z-ai/glm-5.3-flash, via OpenClaude)
+```
+
+### Regras visuais
+
+- **Badges com dado real apenas** — nunca badge vazia (`languages/count` em repo de 1 linguagem) nem redundante (linha "Built with" quando a badge de linguagem já existe).
+- **Sem seção de "funções exploradas"** com badge por função — poluído em cursos longos; funções aparecem no Sobre e nos Detalhes.
+- **Detalhes colapsáveis** (`<details><summary>`) mantêm o README enxuto.
+- **Alertas nativos do GitHub** (`[!TIP]`, `[!IMPORTANT]`) em execução e desafio.
+- **URL-encode obrigatório** nos labels (espaços, acentos, `:`).
 
 ---
 
@@ -76,10 +86,12 @@ Mínimo (a skill pergunta o que faltar):
 
 ## Critérios de pronto
 
-- [ ] `README.md` criado/atualizado na raiz, no modelo padrão
-- [ ] Todos os arquivos de código representados na estrutura
-- [ ] `git status` mostra apenas o `README.md` como alteração
-- [ ] Certificado com link informado (ou marcador `<link-do-certificado>` + aviso)
+- [ ] `README.md` criado/atualizado na raiz, no modelo visual aprovado (banner, badges reais, nav, colapsáveis, alerts, footer)
+- [ ] Nenhuma badge com informação vazia/redundante
+- [ ] Todos os arquivos de código representados no tree/detalhes
+- [ ] `git status` mostra apenas `README.md` (e `.gitignore` da regra 4) como alteração
+- [ ] Certificado com link informado (ou marcador `COLOCAR-LINK-DO-CERTIFICADO` + aviso)
+- [ ] Footer declara o modelo de IA exato usado (nome + versão)
 
 ---
 
