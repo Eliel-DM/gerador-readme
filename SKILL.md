@@ -1,6 +1,6 @@
 ---
 name: gerador-readme
-description: Gera um README.md profissional documentando o repositório atual. Use quando o usuário pedir para criar/documentar o README de um repositório (ex.: repositórios de cursos Alura), inclusive com link de certificado.
+description: "Gera um README.md profissional documentando o repositório atual. Use quando o usuário pedir para criar/documentar o README de um repositório (ex.: repositórios de cursos Alura), inclusive com link de certificado."
 ---
 
 # Gerador de README
